@@ -7,74 +7,74 @@
   "error": null,
   "host_final": "firebasestorage.googleapis.com",
   "version": {
-    "fecha": "2026-11-16",
-    "md5": "8sugAOeEoOTjGuAnaQQ2eg==",
-    "generacion": "1794830990408498",
-    "bytes": 52699793
+    "fecha": "2026-12-03",
+    "md5": "nhnfRwhj8bIKl4VyrZesOA==",
+    "generacion": "1796298832083208",
+    "bytes": 53103456
   },
   "descargado_bytes": 66268,
   "archivos": [
     {
       "nombre": "agency.txt",
-      "fecha": "2026-11-16",
-      "bytes": 1059
+      "fecha": "2026-12-03",
+      "bytes": 1148
     },
     {
       "nombre": "calendar.txt",
-      "fecha": "2026-11-16",
-      "bytes": 483
+      "fecha": "2026-12-03",
+      "bytes": 715
     },
     {
       "nombre": "calendar_dates.txt",
-      "fecha": "2026-11-16",
-      "bytes": 409
+      "fecha": "2026-12-03",
+      "bytes": 1061
     },
     {
       "nombre": "fare_attributes.txt",
-      "fecha": "2026-11-16",
-      "bytes": 280
+      "fecha": "2026-12-03",
+      "bytes": 303
     },
     {
       "nombre": "fare_rules.txt",
-      "fecha": "2026-11-16",
-      "bytes": 1260
+      "fecha": "2026-12-03",
+      "bytes": 1300
     },
     {
       "nombre": "frequencies.txt",
-      "fecha": "2026-11-16",
+      "fecha": "2026-12-03",
       "bytes": 763
     },
     {
       "nombre": "routes.txt",
-      "fecha": "2026-11-16",
-      "bytes": 27768
+      "fecha": "2026-12-03",
+      "bytes": 27894
     },
     {
       "nombre": "shapes.txt",
-      "fecha": "2026-11-16",
-      "bytes": 8643583
+      "fecha": "2026-12-03",
+      "bytes": 8594484
     },
     {
       "nombre": "stop_times.txt",
-      "fecha": "2026-11-16",
-      "bytes": 358064833
+      "fecha": "2026-12-03",
+      "bytes": 357956474
     },
     {
       "nombre": "stops.txt",
-      "fecha": "2026-11-16",
-      "bytes": 925165
+      "fecha": "2026-12-03",
+      "bytes": 917440
     },
     {
       "nombre": "trips.txt",
-      "fecha": "2026-11-16",
-      "bytes": 7340326
+      "fecha": "2026-12-03",
+      "bytes": 7366500
     }
   ],
   "feed_info": false,
   "calendario": {
     "inicio": "2026-05-01",
-    "fin": "2026-12-31"
+    "fin": "2027-12-31"
   },
-  "dias_para_vencer": 45,
-  "revisado": "2026-11-16"
+  "dias_para_vencer": 389,
+  "revisado": "2026-12-07"
 }
