@@ -310,3 +310,18 @@ si vence en menos de 30 días o si ya venció. Se aprovechó para fijar
   a la mitad, p. ej. MT_L4 2 → 5 min). C25 (2 min) y T10 (3 min) no son
   duplicados: así vienen programadas en el feed, con salidas regulares que
   parecen teóricas más que observadas.
+
+## 2026-12-08 — Indexación en buscadores
+El sitio no salía en buscadores: no había `noindex` ni `Disallow`, pero
+faltaban sitemap y canonical. Se agregan:
+- `public/robots.txt`: permite todo salvo `/api/` (el Worker del registro de
+  solicitudes) y apunta al sitemap. Cloudflare antepone sus comentarios de
+  «content signals».
+- `public/sitemap.xml`: solo las páginas estáticas (`/`, `/analisis`,
+  `/datos`, `/solicitar`), sin `<lastmod>` para que no se quede viejo. Las
+  rutas no entran: cada una es un `#ruta=…` dentro del mapa, no una URL propia.
+- `<link rel="canonical">` en cada página, con la URL sin `.html` (Cloudflare
+  redirige `/datos.html` → `/datos` con 307); `og:url` se igualó a ella.
+
+El alta en Google Search Console y Bing Webmaster Tools la hace el mantenedor
+con su cuenta (propiedad de dominio `tocaltepetl.org`).
