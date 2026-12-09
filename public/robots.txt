@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://rutasgdl.tocaltepetl.org/sitemap.xml
